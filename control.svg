@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="586" viewBox="0 0 1000 586" role="img">
+<title>Разница точностей и 95%-е интервалы для девяти пар на 100 контрольных запросах</title>
+<rect width="1000" height="586" fill="#ffffff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="25" y="40" text-anchor="start" font-size="26" font-weight="700" fill="#172F46">Изменение точности на 100 контрольных запросах</text>
+<text x="25" y="71" text-anchor="start" font-size="17" font-weight="400" fill="#425D71">Точка показывает разницу в процентных пунктах. Отрезок — 95%-й парный бутстрэп-интервал.</text>
+<text x="25" y="119" text-anchor="start" font-size="16" font-weight="700" fill="#425D71">Изменение</text>
+<text x="973" y="119" text-anchor="end" font-size="16" font-weight="700" fill="#425D71">Разница [95%]</text>
+<text x="364" y="119" text-anchor="middle" font-size="16" font-weight="400" fill="#425D71">−5</text>
+<path d="M364 132 V538" stroke="#E1E9EB" stroke-width="1"/>
+<text x="429" y="119" text-anchor="middle" font-size="16" font-weight="700" fill="#425D71">0</text>
+<path d="M429 132 V538" stroke="#70889a" stroke-width="2"/>
+<text x="494" y="119" text-anchor="middle" font-size="16" font-weight="400" fill="#425D71">+5</text>
+<path d="M494 132 V538" stroke="#E1E9EB" stroke-width="1"/>
+<text x="559" y="119" text-anchor="middle" font-size="16" font-weight="400" fill="#425D71">+10</text>
+<path d="M559 132 V538" stroke="#E1E9EB" stroke-width="1"/>
+<text x="624" y="119" text-anchor="middle" font-size="16" font-weight="400" fill="#425D71">+15</text>
+<path d="M624 132 V538" stroke="#E1E9EB" stroke-width="1"/>
+<text x="689" y="119" text-anchor="middle" font-size="16" font-weight="400" fill="#425D71">+20</text>
+<path d="M689 132 V538" stroke="#E1E9EB" stroke-width="1"/>
+<text x="754" y="119" text-anchor="middle" font-size="16" font-weight="400" fill="#425D71">+25</text>
+<path d="M754 132 V538" stroke="#E1E9EB" stroke-width="1"/>
+<text x="25" y="161" text-anchor="start" font-size="18" font-weight="700" fill="#007267">Обучение на отказах</text>
+<path d="M520.0 155 H754.0" stroke="#007267" stroke-width="4" stroke-linecap="round"/>
+<circle cx="637.0" cy="155" r="8" fill="#007267" stroke="white" stroke-width="2"/>
+<text x="973" y="161" text-anchor="end" font-size="18" font-weight="700" fill="#007267">+16   [+7, +25]</text>
+<text x="25" y="206" text-anchor="start" font-size="18" font-weight="400" fill="#172F46">Три примера в промпте</text>
+<path d="M364.0 200 H624.0" stroke="#386187" stroke-width="4" stroke-linecap="round"/>
+<circle cx="494.0" cy="200" r="8" fill="#386187" stroke="white" stroke-width="2"/>
+<text x="973" y="206" text-anchor="end" font-size="18" font-weight="400" fill="#386187">+5   [−5, +15]</text>
+<text x="25" y="251" text-anchor="start" font-size="18" font-weight="400" fill="#172F46">196 → 391 шаг</text>
+<path d="M429.0 245 H520.0" stroke="#386187" stroke-width="4" stroke-linecap="round"/>
+<circle cx="468.0" cy="245" r="8" fill="#386187" stroke="white" stroke-width="2"/>
+<text x="973" y="251" text-anchor="end" font-size="18" font-weight="400" fill="#386187">+3   [0, +7]</text>
+<text x="25" y="296" text-anchor="start" font-size="18" font-weight="400" fill="#172F46">Квантизация NF4</text>
+<path d="M403.0 290 H507.0" stroke="#386187" stroke-width="4" stroke-linecap="round"/>
+<circle cx="455.0" cy="290" r="8" fill="#386187" stroke="white" stroke-width="2"/>
+<text x="973" y="296" text-anchor="end" font-size="18" font-weight="400" fill="#386187">+2   [−2, +6]</text>
+<text x="25" y="341" text-anchor="start" font-size="18" font-weight="400" fill="#172F46">Ранг 8 → 16 при α = 16</text>
+<path d="M429.0 335 H468.0" stroke="#386187" stroke-width="4" stroke-linecap="round"/>
+<circle cx="442.0" cy="335" r="8" fill="#386187" stroke="white" stroke-width="2"/>
+<text x="973" y="341" text-anchor="end" font-size="18" font-weight="400" fill="#386187">+1   [0, +3]</text>
+<text x="25" y="386" text-anchor="start" font-size="18" font-weight="400" fill="#172F46">Потери по ответам</text>
+<path d="M377.0 380 H481.0" stroke="#386187" stroke-width="4" stroke-linecap="round"/>
+<circle cx="429.0" cy="380" r="8" fill="#386187" stroke="white" stroke-width="2"/>
+<text x="973" y="386" text-anchor="end" font-size="18" font-weight="400" fill="#386187">0   [−4, +4]</text>
+<text x="25" y="431" text-anchor="start" font-size="18" font-weight="400" fill="#172F46">Ранг 8 → 16 при α/r = 2</text>
+<path d="M364.0 425 H468.0" stroke="#386187" stroke-width="4" stroke-linecap="round"/>
+<circle cx="416.0" cy="425" r="8" fill="#386187" stroke="white" stroke-width="2"/>
+<text x="973" y="431" text-anchor="end" font-size="18" font-weight="400" fill="#386187">−1   [−5, +3]</text>
+<text x="25" y="476" text-anchor="start" font-size="18" font-weight="400" fill="#172F46">Добавление MLP</text>
+<path d="M351.0 470 H468.0" stroke="#386187" stroke-width="4" stroke-linecap="round"/>
+<circle cx="416.0" cy="470" r="8" fill="#386187" stroke="white" stroke-width="2"/>
+<text x="973" y="476" text-anchor="end" font-size="18" font-weight="400" fill="#386187">−1   [−6, +3]</text>
+<text x="25" y="521" text-anchor="start" font-size="18" font-weight="400" fill="#172F46">α от 16 до 32 при r = 16</text>
+<path d="M351.0 515 H455.0" stroke="#386187" stroke-width="4" stroke-linecap="round"/>
+<circle cx="403.0" cy="515" r="8" fill="#386187" stroke="white" stroke-width="2"/>
+<text x="973" y="521" text-anchor="end" font-size="18" font-weight="400" fill="#386187">−2   [−6, +2]</text>
+<text x="25" y="565" text-anchor="start" font-size="15" font-weight="400" fill="#425D71">Интервалы по запросам получены за 4 000 повторов и не отражают разброс между запусками обучения.</text>
+</g></svg>
