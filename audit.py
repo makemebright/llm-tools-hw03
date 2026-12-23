@@ -7,10 +7,14 @@ import json
 import math
 from collections import Counter
 from copy import deepcopy
+from dataclasses import asdict
 from pathlib import Path
 from zipfile import ZipFile
 
 from common import (
+    MODEL,
+    REVISION,
+    SEED,
     compact,
     digest,
     file_sha,
@@ -20,7 +24,7 @@ from common import (
     training_rows,
     user_text,
 )
-from design import VARIANTS
+from design import ATTN, BATCH, LR, MLP, PILOT_N, VARIANTS
 from metrics import (
     argument_mismatches,
     check_predictions,
@@ -34,6 +38,47 @@ from report import PAIRS
 from score import norm_calls, norm_value
 
 
+def check_design(results, variant):
+    """Verify what was actually held fixed, including the two snapshots of one run."""
+    for name, result in results.items():
+        inference = result["inference"]
+        require(inference["shots"] == (3 if name == "three" else 0), f"Демонстрации {name}")
+        stats = result["train"]
+        if name in ("zero", "three"):
+            require(not stats, f"Базовая модель {name}")
+            continue
+        pilot = name in VARIANTS
+        key = name if pilot else variant
+        cfg = VARIANTS[key]
+        count = PILOT_N if pilot else 5000
+        n = count + count // 4
+        steps = math.ceil(n / BATCH)
+        expected = {
+            "variant": key,
+            "config": asdict(cfg),
+            "seed": SEED,
+            "model": MODEL,
+            "revision": REVISION,
+            "batch": BATCH,
+            "lr": LR,
+            "initial_rows": count,
+            "n": n,
+            "negatives": count // 4 if cfg.negatives else 0,
+            "planned_steps": steps,
+            "steps": math.ceil(steps / 2) if name == "half" else steps,
+        }
+        for field, value in expected.items():
+            require(stats[field] == value, f"План обучения {name} — {field}")
+    # plain16 deliberately uses repeated positives, so its lengths must not be matched.
+    comparable = [results[k]["train"] for k, cfg in VARIANTS.items() if cfg.negatives]
+    for field in ("data", "input_tokens", "target_tokens"):
+        require(len({t[field] for t in comparable}) == 1, f"Выборки пилотов — {field}")
+    half, full = (results[k]["train"] for k in ("half", "full"))
+    require(half["signature"] == full["signature"], "Контрольные точки разных запусков")
+    require(half["train_minutes"] <= full["train_minutes"], "Время до контрольной точки")
+    print(f"Проверены {len(VARIANTS)} пилотов, half и full — две точки одного обучения.")
+
+
 def check_tables(data, train, dev):
     tune, control = split_dev(dev)
     splits = [
@@ -44,13 +89,20 @@ def check_tables(data, train, dev):
     for _, refs, key in splits:
         require(data[key] == [r["id"] for r in refs], key)
     with open("experiments.csv", encoding="utf-8", newline="") as stream:
-        table = list(csv.DictReader(stream))
+        reader = csv.DictReader(stream)
+        require(
+            reader.fieldnames
+            == ["name", "trainable_params", "train_minutes", "peak_memory_gb", "dev_accuracy"],
+            "Столбцы experiments.csv",
+        )
+        table = list(reader)
     results = data["results"]
     table, followup = table[: len(results)], table[len(results) :]
     require(
         [r["name"] for r in table] == list(results) == ["zero", "three", *VARIANTS, "half", "full"],
         "Порядок и состав experiments.csv",
     )
+    check_design(results, data["variant"])
     samples, predictions = {}, {}
     code = [file_sha(f) for f in ("train.py", "common.py", "design.py")]
     print("Точные ответы по score.py   dev /300   подбор /200   контроль /100")
@@ -278,6 +330,14 @@ def check_adapter(path, stats):
         )
         cfg = json.loads(archive.read("adapter_config.json"))
         require(cfg["base_model_name_or_path"] == stats["model"], "Другая базовая модель")
+        targets = ATTN + (MLP if stats["config"]["mlp"] else ())
+        require(
+            cfg["peft_type"] == "LORA"
+            and cfg["task_type"] == "CAUSAL_LM"
+            and cfg["revision"] == stats["revision"]
+            and set(cfg["target_modules"]) == set(targets),
+            "Версия модели, тип или набор матриц адаптера",
+        )
         require(
             cfg["r"] == stats["config"]["rank"] and cfg["lora_alpha"] == stats["config"]["alpha"],
             "Несовпадение ранга или alpha",

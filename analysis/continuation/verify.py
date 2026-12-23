@@ -119,8 +119,10 @@ def verify_run(train, dev, table, original, exact_mcnemar, holm):
     by_id = {}
     rows = [{"id": r["id"], "query": r["query"], "tools": r["tools"]} for r in dev]
     expected_names = [f"s2_{a}_{m}" for a in METHODS for m in ("greedy", "guarded")]
+    # The repeated v1 run is a control. Its primary entry in experiments.csv is full.
+    variants = [name for name in expected_names if name != "s2_v1_greedy"]
     verify(
-        [row["name"] for row in table] == expected_names,
+        [row["name"] for row in table] == variants,
         "Состав продолжения в experiments.csv",
     )
     costs = {row["name"]: row for row in table}
@@ -150,16 +152,17 @@ def verify_run(train, dev, table, original, exact_mcnemar, holm):
             verify(json.loads(compact(fresh[name])) == stored["detail"][name], name)
             by_id[name] = keyed(pred)
             result = fresh[name]["dev"]
-            row = costs["s2_" + name]
-            for field in ("trainable_params", "peak_memory_gb", "train_minutes"):
+            if name != "v1_greedy":
+                row = costs["s2_" + name]
+                for field in ("trainable_params", "peak_memory_gb", "train_minutes"):
+                    verify(
+                        abs(float(row[field]) - resources[arm][field]) <= 0.000051,
+                        name + " " + field,
+                    )
                 verify(
-                    abs(float(row[field]) - resources[arm][field]) <= 0.000051,
-                    name + " " + field,
+                    abs(float(row["dev_accuracy"]) - result["accuracy"]) <= 1e-8,
+                    name + " CSV",
                 )
-            verify(
-                abs(float(row["dev_accuracy"]) - result["accuracy"]) <= 1e-8,
-                name + " CSV",
-            )
             line = summary[len(by_id) - 1]
             if arm == "v1":
                 verify(

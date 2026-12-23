@@ -218,11 +218,13 @@ def verify_run(train, dev, table, original, exact_mcnemar, holm):
         for g, refs in groups.items()
     }
     check_selection(tune, scores["tune"])
+    # Direct is the repeated v1 baseline. All four outputs are scored above.
+    variants = [mode for mode in MODES if mode != "direct"]
     require(
-        [r["name"] for r in table] == ["s3_" + m for m in MODES],
+        [r["name"] for r in table] == ["s3_" + m for m in variants],
         "Строки CSV для демонстраций",
     )
-    for mode, row in zip(MODES, table, strict=True):
+    for mode, row in zip(variants, table, strict=True):
         for col in ("trainable_params", "train_minutes", "peak_memory_gb"):
             require(abs(float(row[col]) - original[col]) <= 0.000051, mode + " " + col)
         require(

@@ -11,7 +11,7 @@ from analysis.continuation import verify as stage
 from analysis.continuation.refine import changes_switch, implied_default, select
 from analysis.transfer import probe as rename_probe
 from analysis.transfer import verify as transfer
-from audit import exact_mcnemar, holm
+from audit import check_design, exact_mcnemar, holm
 from common import load, read_rows, user_text
 from probe_cases import (
     CASES,
@@ -22,7 +22,119 @@ from probe_cases import (
     scalar_conflicts,
     verify_cases,
 )
-from score import norm_calls
+from score import norm_calls, score
+
+
+class SubmissionTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.log = load("diagnostics.json")
+        cls.dev = read_rows("data/dev.jsonl")
+
+    def test_test_files_cover_the_same_inputs(self):
+        ids = [r["id"] for r in read_rows("data/test_inputs.jsonl")]
+        self.assertEqual(len(ids), 500)
+        for stem in ("test_answers_base", "test_answers"):
+            answers = read_rows(stem + ".jsonl")
+            self.assertEqual([p["id"] for p in answers], ids)
+            for p in answers:
+                self.assertEqual(set(p), {"id", "calls"})
+                for c in p["calls"] or []:
+                    self.assertEqual(set(c), {"name", "arguments"})
+                    self.assertIsInstance(c["name"], str)
+                    self.assertIsInstance(c["arguments"], dict)
+            if stem == "test_answers":
+                self.assertGreaterEqual(
+                    sum(p["calls"] is not None for p in answers), 475
+                )
+
+    def test_repeated_refs_are_scored_but_not_listed_as_variants(self):
+        with open("experiments.csv", encoding="utf-8") as f:
+            names = [row["name"] for row in csv.DictReader(f)]
+        self.assertEqual(len(set(names)), len(names))
+        self.assertIn("full", names)
+        self.assertTrue({"s2_v1_greedy", "s3_direct"}.isdisjoint(names))
+        for path in (
+            "analysis/continuation/dev/v1/greedy.jsonl",
+            "analysis/transfer/direct.jsonl",
+        ):
+            stats = score(read_rows(path), self.dev)
+            self.assertEqual(
+                stats["accuracy"], self.log["results"]["full"]["dev"]["accuracy"]
+            )
+
+    def test_design_check_rejects_mismatched_comparisons(self):
+        for arm, field in [
+            ("attn16", "seed"),
+            ("lora8", "steps"),
+            ("qlora16", "input_tokens"),
+        ]:
+            results = deepcopy(self.log["results"])
+            results[arm]["train"][field] += 1
+            with self.subTest(arm=arm, field=field), self.assertRaises(ValueError):
+                check_design(results, self.log["variant"])
+
+    def test_report_performance_table_matches_official_scorer(self):
+        table = (
+            Path("report.md")
+            .read_text(encoding="utf-8")
+            .split("## Что изменило качество")[1]
+        )
+        rows = [line for line in table.splitlines() if line.startswith("| ")][:12]
+        for (name, entry), line in zip(
+            self.log["results"].items(), rows[1:], strict=True
+        ):
+            fields = [s.strip().strip("*") for s in line.strip("|").split("|")]
+            self.assertEqual(fields[0].split()[0], name)
+            result = score(read_rows(f"dev_predictions/{name}.jsonl"), self.dev)
+            percentages = [
+                f"{result[k] * 100:.1f}".replace(".", ",")
+                for k in ("accuracy", "name_accuracy", "valid_share")
+            ]
+            self.assertEqual(fields[4:7], percentages, name)
+            correct = [0, 0, 0]
+            for ref, item in zip(self.dev, result["details"], strict=True):
+                correct[min(2, len(ref["answers"]))] += int(item["correct"])
+            self.assertEqual(list(map(int, fields[7:])), correct, name)
+            if entry["train"]:
+                t = entry["train"]
+                numbers = [
+                    t["trainable_params"] / 1e6,
+                    t["train_minutes"],
+                    t["peak_memory_gb"],
+                ]
+                self.assertEqual(
+                    fields[1:4], [f"{v:.2f}".replace(".", ",") for v in numbers], name
+                )
+
+    def test_readme_paired_counts(self):
+        results = self.log["results"]
+        lines = Path("README.md").read_text(encoding="utf-8").splitlines()
+        table = [
+            line
+            for line in lines
+            if line.startswith("| ") and " → " in line and " / " in line
+        ]
+        self.assertEqual(len(table), 7)
+        for line in table:
+            _, arms, counts, delta, control = [
+                x.strip() for x in line.strip("|").split("|")
+            ]
+            a, b = [results[k] for k in arms.split(" → ")]
+            transitions = list(
+                zip(a["dev"]["correct"], b["dev"]["correct"], strict=True)
+            )
+            wins, losses = transitions.count((0, 1)), transitions.count((1, 0))
+            self.assertEqual(counts, f"{wins} / {losses}")
+            self.assertAlmostEqual(
+                float(delta.replace(",", ".").replace("−", "-")),
+                (wins - losses) / 3,
+                places=2,
+            )
+            self.assertEqual(
+                int(control.replace("−", "-")),
+                sum(b["audit"]["correct"]) - sum(a["audit"]["correct"]),
+            )
 
 
 class ProbeTests(unittest.TestCase):
@@ -117,7 +229,7 @@ class ContinuationTests(unittest.TestCase):
     def test_reported_score_is_not_trusted(self):
         tampered = deepcopy(self.table)
         tampered[0]["dev_accuracy"] = "0.99"
-        with self.assertRaisesRegex(ValueError, "v1_greedy CSV"):
+        with self.assertRaisesRegex(ValueError, "v1_guarded CSV"):
             self.replay(tampered)
 
     def test_second_pass_may_only_drop_the_proposed_argument(self):
