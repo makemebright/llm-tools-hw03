@@ -1,0 +1,26 @@
+{
+  "signature": "d8192f7b05bebb2b7fb2944aa895f9650cfa336ccfbe557598f875bad69eb3ec",
+  "files": {
+    "greedy.jsonl": "bfd4c53e56edafde453c5ac31231d39d0f3e7ed233442fe5550f9617fc6be81f",
+    "guarded.jsonl": "f384a0df85a1489714fc7e39b15f2ad955ac89e8a9eaa8ea27054df8ebae7b4d",
+    "second.jsonl": "ee5a029242cf78abf32a0080b113cb6bc05c9a7beb31f28ed83121c6cf682f41"
+  },
+  "adapter": "9f5b1fae2be1a36fe7a82d3a8b284f559c7a20afc2b6dc4ed11441eb0c649a76",
+  "seconds": 133.34880713400025,
+  "extra_seconds": 2.47498829999995,
+  "retried": [
+    "d_0165",
+    "d_0196"
+  ],
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.27.0",
+    "accelerate": "1.16.0",
+    "peft": "0.22.0",
+    "bitsandbytes": "0.50.2",
+    "fla-core": "0.6.1",
+    "triton": "3.6.0"
+  },
+  "hit_limit": 0,
+  "gpu": "Tesla T4"
+}

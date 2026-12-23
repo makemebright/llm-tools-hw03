@@ -1,0 +1,20 @@
+{
+  "seconds": 65.5452829700007,
+  "batch_size": 3,
+  "shots": 0,
+  "device": "cpu",
+  "input_tokens": {
+    "p50": 331,
+    "p95": 394,
+    "max": 394,
+    "sum": 4437
+  },
+  "output_tokens": {
+    "p50": 28,
+    "p95": 38,
+    "max": 38,
+    "sum": 426
+  },
+  "hit_limit": 0,
+  "invalid": 0
+}

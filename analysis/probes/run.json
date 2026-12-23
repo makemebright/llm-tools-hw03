@@ -1,0 +1,40 @@
+{
+  "weights_sha": "5f2caa22f95a1361c003898999953dd1374d0889a2735c8bf189b62ed6f079f5",
+  "cpu": "PyTorch 2.14.1+cpu, Python 3.12.14, Transformers 5.27.0, PEFT 0.22.0, BF16",
+  "predict_sha": "7ef87ee7e404bd920fb9e75b330ca1909d950ee9a40a013d693f1e9753fca978",
+  "cases": {
+    "inputs": "063a75bbd332ac017d49098206d61fdf73aaab21039793d4742ed17f79a0c0e1",
+    "output_sha": "079cfe7fd88b471334d9891bf8c3f382f27f63d5643c3ba3a579779888c555e6",
+    "stats_sha": "29e119ab97fd6067e62f9e5c7928da191e3fa9603a4bfbdf1c71c5da4b46ce39"
+  },
+  "pairs": {
+    "inputs": "f057db053b8bd1e8cda80d6fbf1ac0fe7e267dddac621d001e3bc6aedc666dc7",
+    "output_sha": "2dea1d968634be0e77554db63c43844b1ccc4de0a9a9200bb50493cf14ba2d3a",
+    "stats_sha": "ab4cf20d81a08a1191e8d6326d8a07966ff91d1b9d022cca135d0371c99b30bb"
+  },
+  "paired_results": {
+    "exact_present": 63,
+    "abstained_absent": 70,
+    "both": 58,
+    "switched": 69,
+    "wrong_way": 0,
+    "invalid": 0,
+    "n": 77,
+    "calls_after_removal": [
+      "d_0059",
+      "d_0065",
+      "d_0084",
+      "d_0105",
+      "d_0147",
+      "d_0153",
+      "d_0294"
+    ],
+    "tools": {
+      "1": 25,
+      "3": 22,
+      "2": 23,
+      "4": 6,
+      "5": 1
+    }
+  }
+}

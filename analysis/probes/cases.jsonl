@@ -1,0 +1,16 @@
+{"id":"d_0084","calls":[{"name":"search_news","arguments":{"keyword":"cryptocurrency","language":"en"}},{"name":"search_news","arguments":{"keyword":"renewable energy","language":"en"}}]}
+{"id":"d_0084_without_movies_get_opening","calls":[{"name":"search_news","arguments":{"keyword":"cryptocurrency","language":"en"}},{"name":"search_news","arguments":{"keyword":"renewable energy","language":"en"}}]}
+{"id":"d_0084_without_search_news","calls":[{"name":"search","arguments":{"q":"cryptocurrency"}},{"name":"search","arguments":{"q":"renewable energy"}}]}
+{"id":"d_0010","calls":[{"name":"getorderbyid","arguments":{"getid":"100"}}]}
+{"id":"d_0010_store","calls":[]}
+{"id":"d_0010_books","calls":[{"name":"getorderbyid","arguments":{"getid":"100"}}]}
+{"id":"d_0150","calls":[{"name":"fetch_images","arguments":{"is_id":"abcdefghij"}},{"name":"get_channels","arguments":{"country_id":456}}]}
+{"id":"d_0150_unquoted","calls":[{"name":"fetch_images","arguments":{"is_id":"abcdefghij"}},{"name":"get_channels","arguments":{"country_id":456}}]}
+{"id":"d_0150_string","calls":[{"name":"fetch_images","arguments":{"is_id":"abcdefghij"}},{"name":"get_channels","arguments":{"country_id":"456"}}]}
+{"id":"d_0062","calls":[{"name":"summary","arguments":{"number":"999","street":"Park Avenue","zipcode":"10019"}}]}
+{"id":"d_0062_other_default","calls":[{"name":"summary","arguments":{"number":"999","street":"Park Avenue","zipcode":"90210"}}]}
+{"id":"d_0062_no_default","calls":[{"name":"summary","arguments":{"number":"999","street":"Park Avenue"}}]}
+{"id":"d_0241","calls":[{"name":"get_advisories_by_vendor","arguments":{"vendorid":"54321","limit":3}}]}
+{"id":"d_0241_no_detail","calls":[{"name":"get_advisories_by_vendor","arguments":{"vendorid":"54321","limit":3}}]}
+{"id":"d_0241_paraphrase","calls":[{"name":"get_advisories_by_vendor","arguments":{"vendorid":"54321","limit":3,"info":true}}]}
+{"id":"d_0241_explicit","calls":[{"name":"get_advisories_by_vendor","arguments":{"vendorid":"54321","limit":3,"info":true}}]}

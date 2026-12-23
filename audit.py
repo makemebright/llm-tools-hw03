@@ -29,7 +29,7 @@ from metrics import (
     order_probe,
     paired,
 )
-from prepare import require
+from prepare import HASHES, SCORER, require
 from report import PAIRS
 from score import norm_calls, norm_value
 
@@ -46,6 +46,7 @@ def check_tables(data, train, dev):
     with open("experiments.csv", encoding="utf-8", newline="") as stream:
         table = list(csv.DictReader(stream))
     results = data["results"]
+    table, followup = table[: len(results)], table[len(results) :]
     require(
         [r["name"] for r in table] == list(results) == ["zero", "three", *VARIANTS, "half", "full"],
         "Порядок и состав experiments.csv",
@@ -106,6 +107,12 @@ def check_tables(data, train, dev):
     probe, _ = order_probe(dev, final, reverse)
     require(probe == data["order_probe"], "Перестановка функций")
     print("Обратный порядок инструментов", probe)
+    # The original workflow can still export a standalone first-stage archive.
+    if followup or Path("analysis/continuation").is_dir():
+        from analysis.continuation.verify import verify_run
+
+        print("Продолжение обучения · dev / подбор / контроль")
+        verify_run(train, dev, followup, results["full"]["train"], exact_mcnemar, holm)
     return final, reverse
 
 
@@ -274,11 +281,20 @@ def main():
     parser.add_argument("--pred", type=Path, help="Повторная генерация на тесте или его части")
     parser.add_argument("--cases", nargs="+", default=[], help="Показать ответы на этих ID из dev")
     args = parser.parse_args()
+    require(file_sha("score.py") == SCORER, "Проверьте официальный score.py")
+    for name, checksum in HASHES.items():
+        require(
+            file_sha(f"data/{name}.jsonl") == checksum, f"Данные отличаются от задания — {name}"
+        )
     data = load("diagnostics.json")
     train, dev, test = [read_rows(f"data/{f}.jsonl") for f in ("train", "dev", "test_inputs")]
     primary, reverse = check_tables(data, train, dev)
     check_errors(data, dev, primary, reverse, args.cases)
     coverage(data, train, dev, primary)
+    if Path("analysis/continuation").is_dir():
+        from probe_cases import verify_cases
+
+        verify_cases(dev, primary)
     for filename, key in (
         ("test_answers_base.jsonl", "base_valid"),
         ("test_answers.jsonl", "final_valid"),

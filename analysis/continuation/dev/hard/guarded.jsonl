@@ -1,0 +1,300 @@
+{"id":"d_0001","calls":[{"name":"get_token_price","arguments":{"token":"0x55d398326f99059fF775485246999027B3197955"}},{"name":"get_token_price","arguments":{"token":"0x23581767a106ae21c07d5f206c8ffae99f34cb16"}}]}
+{"id":"d_0002","calls":[]}
+{"id":"d_0003","calls":[{"name":"bacterial_growth","arguments":{"initial_population":1000,"growth_rate":0.05,"time":30}}]}
+{"id":"d_0004","calls":[{"name":"loginuser","arguments":{"username":"jane_doe","password":"strong_password"}},{"name":"get_case_by_id","arguments":{"is_id":"987654"}}]}
+{"id":"d_0005","calls":[{"name":"linecount_linecount","arguments":{"linecount":20}}]}
+{"id":"d_0006","calls":[]}
+{"id":"d_0007","calls":[{"name":"find_max_subarray_sum","arguments":{"nums":[1,-2,3,10,-6,7,3]}}]}
+{"id":"d_0008","calls":[{"name":"facilities_lookup","arguments":{"state":"Lagos","type":"hospital","limit":"5"}}]}
+{"id":"d_0009","calls":[{"name":"codepoint","arguments":{"codepoint":"1F300"}},{"name":"codepoint","arguments":{"codepoint":"1F301"}}]}
+{"id":"d_0010","calls":[{"name":"getorderbyid","arguments":{"getid":"100"}}]}
+{"id":"d_0011","calls":[]}
+{"id":"d_0012","calls":[{"name":"chat_gpt_detector","arguments":{"text":"Ode to the Moon"}},{"name":"chat_gpt_detector","arguments":{"text":"The Sound of Silence"}}]}
+{"id":"d_0013","calls":[{"name":"loginuser","arguments":{"username":"JaneDoe","password":"secretpassword"}}]}
+{"id":"d_0014","calls":[]}
+{"id":"d_0015","calls":[]}
+{"id":"d_0016","calls":[{"name":"get_play_by_play","arguments":{"is_id":"2021020157"}},{"name":"basketball_match_statistics","arguments":{"match_id":"1098886"}}]}
+{"id":"d_0017","calls":[{"name":"get_job_by_task_id","arguments":{"task_id":"mno345"}}]}
+{"id":"d_0018","calls":[{"name":"kanji_stroke_number","arguments":{"ks":15}},{"name":"kanji_stroke_number","arguments":{"ks":20}}]}
+{"id":"d_0019","calls":[{"name":"directions_between_2_locations","arguments":{"end_lat":14.6924,"end_lon":-7.4858,"start_lat":14.6924,"start_lon":-7.4858,"distance_unit":"km"}},{"name":"directions_between_2_locations","arguments":{"end_lat":14.6924,"end_lon":-7.4858,"start_lat":14.6924,"start_lon":-7.4858,"distance_unit":"km"}}]}
+{"id":"d_0020","calls":[]}
+{"id":"d_0021","calls":[{"name":"get_case_by_id","arguments":{"is_id":"24680"}},{"name":"label_sizes","arguments":{"format":"Letter","shape":"square","brand":"Sheetlabels"}}]}
+{"id":"d_0022","calls":[]}
+{"id":"d_0023","calls":[{"name":"get_search_keyword","arguments":{"keyword":"travel"}},{"name":"get_search_keyword","arguments":{"keyword":"food"}}]}
+{"id":"d_0024","calls":[]}
+{"id":"d_0025","calls":[{"name":"final_velocity","arguments":{"initial_velocity":25,"acceleration":3,"time":4}}]}
+{"id":"d_0026","calls":[{"name":"search_product","arguments":{"query":"smartphone","act":"search"}}]}
+{"id":"d_0027","calls":[{"name":"stock_get_annual_avg_div_rate","arguments":{"symbol":"BABA","region":"HK"}}]}
+{"id":"d_0028","calls":[{"name":"calculate_standard_deviation","arguments":{"numbers":[10,20,30,40,50,60,70,80,90,100]}}]}
+{"id":"d_0029","calls":[]}
+{"id":"d_0030","calls":[{"name":"v1_celebrity","arguments":{"min_height":"1.85"}}]}
+{"id":"d_0031","calls":[{"name":"get_screenshot_version_ecoindexes_id_screenshot_get","arguments":{"version":"v0","is_id":"12345"}},{"name":"tsv6","arguments":{"dataset":"world_data","category":"economy","subset":"gdp"}}]}
+{"id":"d_0032","calls":[]}
+{"id":"d_0033","calls":[{"name":"tz_lookup_by_location","arguments":{"lat":-22.906856,"lng":43.152222,"timestamp":1698888000}},{"name":"tz_lookup_by_location","arguments":{"lat":-33.924944,"lng":18.423456,"timestamp":1698888000}}]}
+{"id":"d_0034","calls":[{"name":"get_post_comments","arguments":{"pid":"111222333","count":"15"}},{"name":"get_info_user","arguments":{"username":"FitnessFreak456"}}]}
+{"id":"d_0035","calls":[{"name":"earnings","arguments":{"symb":"META"}},{"name":"v1_exchangerate","arguments":{"pair":"CHF_USD"}}]}
+{"id":"d_0036","calls":[{"name":"spac_price_targets","arguments":{"symbol":"LCID"}},{"name":"earnings_history","arguments":{"ticker":"LCID"}}]}
+{"id":"d_0037","calls":[{"name":"list_of_games","arguments":{"title":"war","limit":10}},{"name":"list_of_games","arguments":{"exact":"Cyberpunk 2077"}}]}
+{"id":"d_0038","calls":[{"name":"earnings_estimate","arguments":{"ticker":"AAPL"}},{"name":"market_get_compact","arguments":{"is_id":"NYSE_IDX_NASDAQ"}}]}
+{"id":"d_0039","calls":[]}
+{"id":"d_0040","calls":[{"name":"project_population","arguments":{"current_pop":10000,"num_years":15,"annual_growth":3}}]}
+{"id":"d_0041","calls":[{"name":"artist_related","arguments":{"is_id":"4dpARuHoyZn8yCwv32u2u"}},{"name":"get_genres","arguments":{"keyword":"UK"}}]}
+{"id":"d_0042","calls":[{"name":"probability_of_consecutive_rolls","arguments":{"target_value":3,"num_rolls":3,"num_sides":6}}]}
+{"id":"d_0043","calls":[{"name":"find_missing_number","arguments":{"nums":[10,20,30,40,50]}}]}
+{"id":"d_0044","calls":[]}
+{"id":"d_0045","calls":[{"name":"get_coupons_endpoint","arguments":{"connection":"close"}},{"name":"matchh2hduel","arguments":{"is_id":171819}}]}
+{"id":"d_0046","calls":[{"name":"get_pictionary_word","arguments":{"difficulty":"medium"}},{"name":"playstationdeals","arguments":{"count":10}}]}
+{"id":"d_0047","calls":[]}
+{"id":"d_0048","calls":[{"name":"predict_forest_area","arguments":{"location":"Amazon rainforest","num_years":20,"include_humans":true}}]}
+{"id":"d_0049","calls":[{"name":"v1_loremipsum","arguments":{"random":"true","paragraphs":1}},{"name":"v1_historicalfigures","arguments":{"name":"renaissance"}}]}
+{"id":"d_0050","calls":[{"name":"getqrcode","arguments":{"type":"mailto","value":"myemail@example.com"}},{"name":"getqrcode","arguments":{"type":"telno","value":"123-456-7890"}}]}
+{"id":"d_0051","calls":[]}
+{"id":"d_0052","calls":[{"name":"calculate_median","arguments":{"numbers":[12.5,7.3,9.1,11.6]}},{"name":"displacement","arguments":{"initial_velocity":3.0,"acceleration":2.0,"time":4.0}}]}
+{"id":"d_0053","calls":[]}
+{"id":"d_0054","calls":[{"name":"forex_quotes","arguments":{"target":"USD","source":"EUR"}}]}
+{"id":"d_0055","calls":[]}
+{"id":"d_0056","calls":[{"name":"reverse_string","arguments":{"text":"Machine learning"}}]}
+{"id":"d_0057","calls":[{"name":"revenue_estimate","arguments":{"ticker":"AAPL"}}]}
+{"id":"d_0058","calls":[]}
+{"id":"d_0059","calls":[{"name":"get_products_in_category","arguments":{"skip":0,"limit":5,"category":"Books"}}]}
+{"id":"d_0060","calls":[{"name":"calculate_calorie_intake","arguments":{"weight_kg":90,"height_cm":190,"age":40,"sex":"male","activity_level":5,"goal":"gain"}},{"name":"get_dna_sequence","arguments":{"sequence_id":"NM_001177961","file_format":"fasta"}}]}
+{"id":"d_0061","calls":[{"name":"get_zip_code_in_mexico","arguments":{"zipcode":"06700"}},{"name":"get_zip_code_in_mexico","arguments":{"zipcode":"37000"}}]}
+{"id":"d_0062","calls":[{"name":"summary","arguments":{"number":"999","street":"Park Avenue"}}]}
+{"id":"d_0063","calls":[{"name":"can_attend_all_meetings","arguments":{"intervals":[[7,10],[2,4]]}}]}
+{"id":"d_0064","calls":[{"name":"echo","arguments":{"msg":"Hello, world!"}}]}
+{"id":"d_0065","calls":[{"name":"search","arguments":{"type":"artists","q":"Taylor Swift"}}]}
+{"id":"d_0066","calls":[{"name":"is_hotel_available","arguments":{"hotel":"Queens Hotel","city":"Berlin","checkin":"2022-03-17","checkout":"2022-03-22"}},{"name":"is_hotel_available","arguments":{"hotel":"Royal Hotel","city":"Paris","checkin":"2022-04-12","checkout":"2022-04-17"}}]}
+{"id":"d_0067","calls":[]}
+{"id":"d_0068","calls":[{"name":"get_dna_sequence","arguments":{"sequence_id":"human_insulin","file_format":"fasta"}},{"name":"is_leap_year","arguments":{"year":2004}}]}
+{"id":"d_0069","calls":[{"name":"search_by_coordinates_point","arguments":{"lng":"-74.0060","lat":"40.7128","query":"chargepoint","min_kw":"50","max_kw":"150","available":"true"}}]}
+{"id":"d_0070","calls":[{"name":"recitations_by_chapter_number","arguments":{"chapter_number":3,"recitation_id":456}}]}
+{"id":"d_0071","calls":[{"name":"greatest_of_all_time_hot_100_songs","arguments":{"range":"1-10"}},{"name":"netherlands_songs","arguments":{"range":"1-5","date":"2022-03-01"}}]}
+{"id":"d_0072","calls":[{"name":"get_train_data_mrt_id_id_get","arguments":{"is_id":"54321"}},{"name":"v1_airlines","arguments":{"name":"Emirates"}}]}
+{"id":"d_0073","calls":[{"name":"movies_get_popularity","arguments":{"longitude":-73.9912,"latitude":40.7128,"radius":20}},{"name":"title_get_technical","arguments":{"tconst":"tt8765432"}}]}
+{"id":"d_0074","calls":[]}
+{"id":"d_0075","calls":[{"name":"calculate_standard_deviation","arguments":{"numbers":[15.2,14.8,15.1,14.9,15.0]}}]}
+{"id":"d_0076","calls":[{"name":"get_a_conversation_turn","arguments":{"is_id":12345}},{"name":"get_products","arguments":{"skip":0,"limit":10}}]}
+{"id":"d_0077","calls":[]}
+{"id":"d_0078","calls":[{"name":"get_web_detection","arguments":{"image":"https://example.com/image9.jpg"}},{"name":"get_web_detection","arguments":{"image":"https://example.com/image10.jpg"}}]}
+{"id":"d_0079","calls":[{"name":"get_forecastdata_by_lat_lon","arguments":{"lat":33,"lon":-143,"lang":"en"}},{"name":"alerts_active_region_region","arguments":{"region":"SYD"}}]}
+{"id":"d_0080","calls":[{"name":"average","arguments":{"numbers":[10.5,20.3,30.1,40.7]}}]}
+{"id":"d_0081","calls":[{"name":"circle_area","arguments":{"radius":5}},{"name":"circle_area","arguments":{"radius":10}},{"name":"circle_area","arguments":{"radius":15}}]}
+{"id":"d_0082","calls":[]}
+{"id":"d_0083","calls":[{"name":"multiple_guids","arguments":{"number":"15"}},{"name":"multiple_guids","arguments":{"number":"25"}}]}
+{"id":"d_0084","calls":[{"name":"search_news","arguments":{"keyword":"cryptocurrency","language":"en"}},{"name":"search_news","arguments":{"keyword":"renewable energy","language":"en"}}]}
+{"id":"d_0085","calls":[{"name":"industry_list","arguments":{"alias":"energy"}},{"name":"airplanes_by_brand","arguments":{"brand":"Bombardier"}}]}
+{"id":"d_0086","calls":[{"name":"products_list","arguments":{"adp":"goodsId","cat_id":"Kids","min_price":20,"max_price":40}},{"name":"products_list","arguments":{"adp":"goodsId","cat_id":"Accessories","sort":1}}]}
+{"id":"d_0087","calls":[{"name":"v1_exchangerate","arguments":{"pair":"USD_EUR"}},{"name":"v1_exchangerate","arguments":{"pair":"USD_YEN"}}]}
+{"id":"d_0088","calls":[{"name":"minecraft","arguments":{"username":"MinecraftGuru"}}]}
+{"id":"d_0089","calls":[{"name":"billboard_hot_100","arguments":{"week":"2023-08-26"}},{"name":"billboard_hot_100","arguments":{"week":"2023-09-02"}},{"name":"billboard_hot_100","arguments":{"week":"2022-12-03"}}]}
+{"id":"d_0090","calls":[]}
+{"id":"d_0091","calls":[{"name":"is_power_of_two","arguments":{"num":32}}]}
+{"id":"d_0092","calls":[{"name":"racecards","arguments":{"date":"2022-08-15"}},{"name":"racecards","arguments":{"date":"2022-08-14"}},{"name":"racecards","arguments":{"date":"2022-08-13"}}]}
+{"id":"d_0093","calls":[{"name":"find_first_non_repeating_char","arguments":{"s":"kubernetes"}},{"name":"calculate_age","arguments":{"birthdate":"1985-03-25"}},{"name":"is_anagram_phrase","arguments":{"phrase1":"Astronomer","phrase2":"Moon starer"}}]}
+{"id":"d_0094","calls":[{"name":"mean_confidence_interval","arguments":{"std_dev":4,"sample_size":55,"mean":12}}]}
+{"id":"d_0095","calls":[{"name":"song_download","arguments":{"track_url":"https://soundcloud.com/imagelennon/imagelennon"}},{"name":"song_download","arguments":{"track_url":"https://soundcloud.com/shapeofyou/shapeofyou"}}]}
+{"id":"d_0096","calls":[]}
+{"id":"d_0097","calls":[{"name":"project_population","arguments":{"current_pop":10000000,"num_years":20,"annual_growth":2.0}},{"name":"calculate_calorie_intake","arguments":{"weight_kg":60,"height_cm":165,"age":25,"sex":"female","activity_level":3,"goal":"lose"}}]}
+{"id":"d_0098","calls":[{"name":"retrieve_user","arguments":{"user_id":"123456"}},{"name":"retrieve_user","arguments":{"user_id":"789012"}}]}
+{"id":"d_0099","calls":[{"name":"search_web","arguments":{"q":"best hiking trails in Colorado"}},{"name":"search","arguments":{"q":"sunflowers"}}]}
+{"id":"d_0100","calls":[{"name":"get_1_3_add_working_days","arguments":{"country_code":"US","start_date":"2023-01-01","increment":5,"include_start":false}}]}
+{"id":"d_0101","calls":[{"name":"cell_density","arguments":{"od":0.8,"dilution":10}}]}
+{"id":"d_0102","calls":[{"name":"measure_distance","arguments":{"lon1":-118.2437,"lon2":-99.1332,"lat1":34.0522,"lat2":19.4326}}]}
+{"id":"d_0103","calls":[{"name":"numerical_derivative","arguments":{"function":"lambda x: math.sqrt(x)","x":4}},{"name":"numerical_derivative","arguments":{"function":"lambda x: math.tan(x)","x":"math.pi / 4"}}]}
+{"id":"d_0104","calls":[{"name":"transactions","arguments":{"zipcode":"90210","page":"3"}}]}
+{"id":"d_0105","calls":[{"name":"daily","arguments":{"location":"Chicago","periods":7}},{"name":"daily","arguments":{"location":"Toronto","periods":7}}]}
+{"id":"d_0106","calls":[{"name":"getfutureeventsbytopic","arguments":{"topic":"Artificial Intelligence","page":3}},{"name":"get_vehicule_info","arguments":{"host_name":"https://mycustomhost.com","immatriculation":"CC-789-DE"}}]}
+{"id":"d_0107","calls":[]}
+{"id":"d_0108","calls":[]}
+{"id":"d_0109","calls":[{"name":"find_missing_ranges","arguments":{"nums":[15,20,35,40],"lower":10,"upper":50}}]}
+{"id":"d_0110","calls":[{"name":"player_latest_media","arguments":{"player_id":998877}},{"name":"prematchform","arguments":{"is_id":443322}}]}
+{"id":"d_0111","calls":[{"name":"get_cities","arguments":{"keyword":"asia"}},{"name":"district_detail_of_specific_division","arguments":{"division_name":"Rangpur"}},{"name":"measure_distance","arguments":{"lon1":-118.2437,"lat1":34.0522,"lon2":-74.006,"lat2":37.7749,"unit":"mi"}}]}
+{"id":"d_0112","calls":[{"name":"random_credit_card_by_id","arguments":{"is_id":12345}}]}
+{"id":"d_0113","calls":[{"name":"local_weather_api","arguments":{"q":"London, UK","aqi":"yes","format":"xml","alerts":"yes","num_of_days":5}}]}
+{"id":"d_0114","calls":[{"name":"iplookup","arguments":{"ip":"8.8.8.8"}}]}
+{"id":"d_0115","calls":[{"name":"generate_a_qr_code_image","arguments":{"d":"vCard data for John Doe","logotext":"John Doe","t":"vCard","fgdcolor":"000000","qrsize":300,"lang":"jp","e":15,"addtext":"John Doe","txtcolor":"000000","bgdcolor":"FFFFFF"}}]}
+{"id":"d_0116","calls":[{"name":"binary_search","arguments":{"arr":[1,2,3,4,5,6,7,8,9],"target":9}},{"name":"is_armstrong_number","arguments":{"num":9474}}]}
+{"id":"d_0117","calls":[{"name":"std_deviation","arguments":{"numbers":[1.5,2.5,3.5,4.5,5.5]}},{"name":"neuronal_activity_rate","arguments":{"synaptic_input_rate":100,"synaptic_weight":0.8,"decay_constant":0.2}}]}
+{"id":"d_0118","calls":[{"name":"rgb_to_hsl","arguments":{"r":0,"g":0,"b":255}},{"name":"rgb_to_hsl","arguments":{"r":127,"g":255,"b":255}},{"name":"whois","arguments":{"q":"wikipedia.org"}}]}
+{"id":"d_0119","calls":[{"name":"busca_por_simbolo","arguments":{"function":"TIME_SERIES_DAILY","apikey":"your_api_key","outputsize":"compact","symbol":"GOOGL"}},{"name":"busca_por_simbolo","arguments":{"function":"TIME_SERIES_WEEKLY","apikey":"your_api_key","outputsize":"compact","symbol":"GOOGL"}}]}
+{"id":"d_0120","calls":[{"name":"get_products_in_category","arguments":{"skip":20,"limit":10,"category":"electronics"}}]}
+{"id":"d_0121","calls":[{"name":"sentence","arguments":{"amount":1}}]}
+{"id":"d_0122","calls":[{"name":"constructor_standings","arguments":{"season_id":2019}},{"name":"constructor_standings","arguments":{"season_id":2021}}]}
+{"id":"d_0123","calls":[{"name":"uniquestageimage","arguments":{"is_id":7000}},{"name":"uniquestageimage","arguments":{"is_id":8000}},{"name":"uniquestageimage","arguments":{"is_id":9000}}]}
+{"id":"d_0124","calls":[{"name":"t2g_kurs_check","arguments":{"date":"2018-12-31","valuta":"PHP"}}]}
+{"id":"d_0125","calls":[{"name":"get_sample_userprofile","arguments":{"count":4,"locale":"it"}},{"name":"get_sample_userprofile","arguments":{"count":6,"locale":"ja"}}]}
+{"id":"d_0126","calls":[{"name":"artist_discovered_on","arguments":{"is_id":"66CXWjxzUzDmzUq5n5j2dK"}}]}
+{"id":"d_0127","calls":[{"name":"flatten_list","arguments":{"nested_list":[1,[2,[3,[4,5]]],6]}}]}
+{"id":"d_0128","calls":[{"name":"specific_transactions","arguments":{"hash":"0xabcdef1234567890","symbol":"ETH"}}]}
+{"id":"d_0129","calls":[{"name":"singleoffer","arguments":{"singleav":"item456"}},{"name":"retrieve_rewards","arguments":{"slug":"cryptoart"}}]}
+{"id":"d_0130","calls":[{"name":"latest_sold","arguments":{"gallery":"Art Blocks","sort":"date_sold"}},{"name":"check_domain_info","arguments":{"domain":"google.com"}}]}
+{"id":"d_0131","calls":[{"name":"reverse_string","arguments":{"text":"Genetic algorithms"}},{"name":"count_occurrences","arguments":{"lst":["Python","Java","Python","C++","Java","Java"]}}]}
+{"id":"d_0132","calls":[{"name":"calculate_age","arguments":{"birthdate":"2005-12-31"}}]}
+{"id":"d_0133","calls":[{"name":"article_page","arguments":{"is_id":789,"limit":3}},{"name":"article_page","arguments":{"is_id":101,"limit":3}}]}
+{"id":"d_0134","calls":[{"name":"get_10_year_historical_quarterly_prices","arguments":{"ticker":"INTC"}},{"name":"get_10_year_historical_quarterly_prices","arguments":{"ticker":"IBM"}},{"name":"free_access","arguments":{"get_dash_url":"free_access_url_012"}}]}
+{"id":"d_0135","calls":[{"name":"is_prime","arguments":{"num":101}},{"name":"density","arguments":{"mass":200,"volume":50}},{"name":"calculate_median","arguments":{"numbers":[1,2,3,4,5,6,7,8,9]}}]}
+{"id":"d_0136","calls":[{"name":"is_rotation","arguments":{"str1":"hello","str2":"lohel"}},{"name":"generate_random_string","arguments":{"length":8,"uppercase":false,"lowercase":true,"digits":false,"special_chars":false}}]}
+{"id":"d_0137","calls":[{"name":"get_breed_information","arguments":{"breed":"Labrador Retriever"}},{"name":"get_breed_information","arguments":{"breed":"German Shepherd"}}]}
+{"id":"d_0138","calls":[{"name":"match","arguments":{"is_id":54321}}]}
+{"id":"d_0139","calls":[{"name":"calculate_investment_return","arguments":{"initial_amount":25000,"interest_rate":0.02,"num_years":25}}]}
+{"id":"d_0140","calls":[{"name":"tsv6","arguments":{"dataset":"world_data","category":"economy","subset":"europe","format":"json"}}]}
+{"id":"d_0141","calls":[{"name":"generate_random_string","arguments":{"length":7,"uppercase":true,"lowercase":true}}]}
+{"id":"d_0142","calls":[{"name":"job_salary","arguments":{"job_title":"software engineer","location":"New York City","radius":"200"}},{"name":"get_4_date_endpoint","arguments":{"base":"USD","symbols":"EUR,JPY","date":"2023-03-15"}}]}
+{"id":"d_0143","calls":[]}
+{"id":"d_0144","calls":[{"name":"get_by_origin","arguments":{"origin":"Middle East"}},{"name":"get_by_origin","arguments":{"origin":"Antarctica"}}]}
+{"id":"d_0145","calls":[{"name":"detailed_food_recipe_by_id","arguments":{"is_id":"87654"}},{"name":"filter_fats","arguments":{"fat_in_grams_lt":40,"fat_in_grams_gt":25}},{"name":"get_recipe_by_id","arguments":{"is_id":"43210"}}]}
+{"id":"d_0146","calls":[]}
+{"id":"d_0147","calls":[{"name":"is_power","arguments":{"num":729,"base":3}},{"name":"is_power","arguments":{"num":16,"base":4}}]}
+{"id":"d_0148","calls":[{"name":"getbystock","arguments":{"symbol":"AAPL"}},{"name":"ticker_per_symbol","arguments":{"market":"global","symbol":"ETHUSD"}}]}
+{"id":"d_0149","calls":[{"name":"is_valid_email","arguments":{"email":"info@domain.co.uk"}},{"name":"is_valid_email","arguments":{"email":"no_at_symbol.com"}}]}
+{"id":"d_0150","calls":[{"name":"fetch_images","arguments":{"is_id":"abcdefghij"}},{"name":"get_channels","arguments":{"country_id":456}}]}
+{"id":"d_0151","calls":[{"name":"find_next_greater_element","arguments":{"nums":[3,4,1,1,5,9,2,6,5,3,5]}}]}
+{"id":"d_0152","calls":[{"name":"getlensitem","arguments":{"lens_id":"75319"}},{"name":"following_by_username","arguments":{"username":"JustinBieber"}}]}
+{"id":"d_0153","calls":[{"name":"ayah_recitations","arguments":{"recitation_id":101,"ayah_key":"5:89"}}]}
+{"id":"d_0154","calls":[{"name":"is_leap_year","arguments":{"year":2008}},{"name":"simulate_query_database","arguments":{"table":"employees","conditions":[{"age":30,"department":"HR"}]}}]}
+{"id":"d_0155","calls":[]}
+{"id":"d_0156","calls":[]}
+{"id":"d_0157","calls":[{"name":"challenge","arguments":{"hashtag":"10YearChallenge"}},{"name":"challenge","arguments":{"hashtag":"InMyFeelingsChallenge"}}]}
+{"id":"d_0158","calls":[{"name":"top_paid_mac_apps","arguments":{"category":"6016","country":"ca","lang":"fr","num":75}}]}
+{"id":"d_0159","calls":[{"name":"categorize_website","arguments":{"url":"https://www.nytimes.com"}},{"name":"categorize_website","arguments":{"url":"https://www.bbc.com"}},{"name":"businessplan","arguments":{"idea":"sustainable fashion brand"}}]}
+{"id":"d_0160","calls":[{"name":"probability_of_consecutive_rolls","arguments":{"target_value":3,"num_rolls":4,"num_sides":8}},{"name":"neuronal_activity_rate","arguments":{"synaptic_input_rate":200,"synaptic_weight":0.8,"decay_constant":0.15}}]}
+{"id":"d_0161","calls":[{"name":"investment_profit","arguments":{"amount":1000,"rate":0.05,"years":10}}]}
+{"id":"d_0162","calls":[{"name":"specifications_by_make_model","arguments":{"make":"Honda","model":"CBR600RR"}},{"name":"specifications_by_make_model","arguments":{"make":"Yamaha","model":"YZF-R1"}}]}
+{"id":"d_0163","calls":[{"name":"mean_confidence_interval","arguments":{"std_dev":4,"sample_size":80,"mean":20,"confidence":0.9}},{"name":"mean_confidence_interval","arguments":{"std_dev":4,"sample_size":80,"mean":20,"confidence":0.95}}]}
+{"id":"d_0164","calls":[{"name":"gamesdata","arguments":{"app_id":730}}]}
+{"id":"d_0165","calls":[{"name":"mean_confidence_interval","arguments":{"std_dev":0.5,"sample_size":1000,"mean":50}}]}
+{"id":"d_0166","calls":[{"name":"binary_search","arguments":{"arr":[1,2,3,4,5],"target":3}},{"name":"reverse_words","arguments":{"sentence":"Data science is cool"}}]}
+{"id":"d_0167","calls":[]}
+{"id":"d_0168","calls":[{"name":"mouldinformation","arguments":{"tenantid":"XYZ789"}},{"name":"airplanes_ordered_by_descending","arguments":{"ordering":"model"}},{"name":"data_by_id","arguments":{"is_id":"67890"}}]}
+{"id":"d_0169","calls":[{"name":"reverse_string","arguments":{"text":"hello world"}}]}
+{"id":"d_0170","calls":[{"name":"weight_category","arguments":{"bmi":30}}]}
+{"id":"d_0171","calls":[{"name":"user_highlights_list","arguments":{"userid":"POIUYTREWQASDFGHJKLMNBVCXZ"}},{"name":"user_feed_video_posts_v2","arguments":{"limit":25,"username":"therock","sec_uid":"ZYXWVUTSRQPONMLKJIHGFEDCBA"}}]}
+{"id":"d_0172","calls":[{"name":"triangle_area","arguments":{"base":10,"height":15}}]}
+{"id":"d_0173","calls":[{"name":"models_by_make_id_year_category","arguments":{"year":2015,"category":"cruiser","make":123}}]}
+{"id":"d_0174","calls":[]}
+{"id":"d_0175","calls":[{"name":"calculate_standard_deviation","arguments":{"numbers":"list(range(1, 11))"}}]}
+{"id":"d_0176","calls":[{"name":"is_power_of_two","arguments":{"num":32}},{"name":"is_power_of_two","arguments":{"num":64}}]}
+{"id":"d_0177","calls":[{"name":"market_undervalued_large_caps","arguments":{"start":50}}]}
+{"id":"d_0178","calls":[{"name":"project_investment_growth","arguments":{"principal":5000,"annual_addition":1000,"years":5,"return_rate":0.05,"inflation":"[0.015, 0.017, 0.019, 0.021, 0.023]","inflation_adjusted":false}}]}
+{"id":"d_0179","calls":[{"name":"stockprice","arguments":{"symbol":"MSFT"}},{"name":"stockprice","arguments":{"symbol":"AMZN"}},{"name":"cci","arguments":{"symbol":"EUR/USD","interval":"1week"}}]}
+{"id":"d_0180","calls":[]}
+{"id":"d_0181","calls":[{"name":"define_a_word_search","arguments":{"term":"synergy"}}]}
+{"id":"d_0182","calls":[]}
+{"id":"d_0183","calls":[{"name":"future_investment_value","arguments":{"present_value":10000,"annual_interest_rate":0.03,"years":10}}]}
+{"id":"d_0184","calls":[{"name":"title_cast_crew","arguments":{"is_id":"tt0111161"}}]}
+{"id":"d_0185","calls":[{"name":"expand_around_center","arguments":{"s":"civicracecar","left":0,"right":0}},{"name":"expand_around_center","arguments":{"s":"civicracecar","left":10,"right":10}},{"name":"euclidean_distance","arguments":{"point_a":[-1,-1],"point_b":[2,3]}}]}
+{"id":"d_0186","calls":[{"name":"find_missing_number","arguments":{"nums":[0,1,2,3,5,6,7,8,9]}},{"name":"is_rotation","arguments":{"str1":"abcde","str2":"cdeab"}}]}
+{"id":"d_0187","calls":[{"name":"calculate_standard_deviation","arguments":{"numbers":[50.5,55.75,52.25,56.5,53.25]}}]}
+{"id":"d_0188","calls":[{"name":"tour_rankings","arguments":{"tour_id":1,"season":2021}}]}
+{"id":"d_0189","calls":[{"name":"get_products","arguments":{"limit":10,"skip":0}},{"name":"get_products","arguments":{"limit":5,"skip":20}}]}
+{"id":"d_0190","calls":[{"name":"is_rotation","arguments":{"str1":"waterbottle","str2":"erbottlewat"}}]}
+{"id":"d_0191","calls":[{"name":"calculate_factorial","arguments":{"n":5}},{"name":"longest_common_prefix","arguments":{"strs":["apple","ape","application"]}}]}
+{"id":"d_0192","calls":[]}
+{"id":"d_0193","calls":[{"name":"get_signals","arguments":{"coin":"BTC","exchange":"Binance","market_type":"SPOT"}},{"name":"stock_get_stock_historical_price_data","arguments":{"symbol":"TSLA","start_date":"2021-01-01","time_interval":"monthly","end_date":"2021-12-31"}}]}
+{"id":"d_0194","calls":[{"name":"retrieving_a_collection","arguments":{"collection_slug":"azuki"}},{"name":"retrieving_a_collection","arguments":{"collection_slug":"clonex"}}]}
+{"id":"d_0195","calls":[{"name":"bacterial_growth","arguments":{"initial_population":500,"growth_rate":0.05,"time":30}}]}
+{"id":"d_0196","calls":[{"name":"local_weather_api","arguments":{"q":"Sydney","num_of_days":7,"aqi":"no","alerts":"no","lang":"en"}}]}
+{"id":"d_0197","calls":[{"name":"title_v2_get_business","arguments":{"tconst":"tt0111161"}},{"name":"title_v2_get_business","arguments":{"tconst":"tt0120737"}},{"name":"title_v2_get_business","arguments":{"tconst":"tt0133093"}}]}
+{"id":"d_0198","calls":[{"name":"calculate_calorie_intake","arguments":{"weight_kg":75,"height_cm":170,"age":50,"sex":"female","activity_level":1,"goal":"maintain"}}]}
+{"id":"d_0199","calls":[{"name":"autocomplete","arguments":{"query":"Madrid","locale":"es"}},{"name":"autocomplete","arguments":{"query":"Barcelona","locale":"es"}},{"name":"street","arguments":{"street":"Gran Vía","language":"es"}}]}
+{"id":"d_0200","calls":[]}
+{"id":"d_0201","calls":[{"name":"get_order","arguments":{"is_id":"2468101214"}}]}
+{"id":"d_0202","calls":[{"name":"get_plus_one","arguments":{"number":100}},{"name":"get_plus_one","arguments":{"number":200}},{"name":"get_plus_one","arguments":{"number":300}}]}
+{"id":"d_0203","calls":[{"name":"neuronal_activity_rate","arguments":{"synaptic_input_rate":800,"synaptic_weight":1.4,"decay_constant":0.25}},{"name":"std_deviation","arguments":{"numbers":[3.2,3.4,3.6,3.8,4.0]}}]}
+{"id":"d_0204","calls":[{"name":"local_osm_v1_z_x_y_png","arguments":{"y":1234,"z":14,"x":2345}}]}
+{"id":"d_0205","calls":[]}
+{"id":"d_0206","calls":[{"name":"get_vehicle_models","arguments":{"make":"Nissan"}},{"name":"get_vehicle_models","arguments":{"make":"Volkswagen"}}]}
+{"id":"d_0207","calls":[]}
+{"id":"d_0208","calls":[{"name":"property_details","arguments":{"property_url":"https://www.zillow.com/homedetails/123-Main-St-Anytown-USA-12345/98765432_zpid/"}},{"name":"retrieve_aggregated_loan_offers","arguments":{"collection":"Autoglyphs"}}]}
+{"id":"d_0209","calls":[{"name":"monthly_mortgage_payment","arguments":{"loan_amount":150000.0,"annual_interest_rate":0.035,"loan_term_years":15}}]}
+{"id":"d_0210","calls":[]}
+{"id":"d_0211","calls":[{"name":"analyze_social_group_dynamics","arguments":{"total":30,"extroverts":18,"introverts":12}},{"name":"structural_analysis","arguments":{"building_id":"345","floor_numbers":[8,12,16]}}]}
+{"id":"d_0212","calls":[{"name":"nhl_standings","arguments":{"year":"2019","group":"division"}}]}
+{"id":"d_0213","calls":[{"name":"probability_of_consecutive_rolls","arguments":{"target_value":3,"num_rolls":5,"num_sides":4}},{"name":"neuronal_activity_rate","arguments":{"synaptic_input_rate":50}}]}
+{"id":"d_0214","calls":[{"name":"get_economic_calendar_news_over_a_period_of_time","arguments":{"time_start":"2023-02-01 00:00:00+00:00","time_finish":"2023-02-05 00:00:00+00:00"}},{"name":"binance_charts","arguments":{"symbol":"ADAUSDT","interval":"2h","limit":2}}]}
+{"id":"d_0215","calls":[{"name":"get_gas_fee_funding_wallets","arguments":{"is_id":"vwx555","limit":400,"offset":300}}]}
+{"id":"d_0216","calls":[{"name":"get_post_by_id","arguments":{"post_id":"111222"}},{"name":"get_all_posts","arguments":{"per_page":5,"page":2}}]}
+{"id":"d_0217","calls":[{"name":"calculate_quarterly_dividend","arguments":{"total_dividend":200000,"num_shares":10000}},{"name":"california_alimony","arguments":{"payor_monthly_income":8000,"recipient_monthly_income":3000,"duration_years":10}}]}
+{"id":"d_0218","calls":[{"name":"latest_retrieve_selected_160_symbols","arguments":{"requestedsymbols":"XRC,HG"}},{"name":"gas_price","arguments":{"chain":"polygon-mumbai-testnet"}},{"name":"gas_price","arguments":{"chain":"ethereum-kovan-testnet"}}]}
+{"id":"d_0219","calls":[{"name":"title_get_parental_guide","arguments":{"tconst":"tt0111161"}}]}
+{"id":"d_0220","calls":[{"name":"get_holidays_by_year","arguments":{"year":2022,"country_code":"US"}}]}
+{"id":"d_0221","calls":[]}
+{"id":"d_0222","calls":[{"name":"trip_details","arguments":{"trip_uid":"TRIP901"}},{"name":"trip_details","arguments":{"trip_uid":"TRIP234"}},{"name":"trip_details","arguments":{"trip_uid":"TRIP567"}}]}
+{"id":"d_0223","calls":[{"name":"search_by_weight","arguments":{"input_weight":"180-190"}},{"name":"discover","arguments":{"link":"https://example2.com"}}]}
+{"id":"d_0224","calls":[{"name":"get_breed_information","arguments":{"breed":"Labrador Retriever"}},{"name":"singleoffer","arguments":{"is_id":"12345"}}]}
+{"id":"d_0225","calls":[{"name":"retrieve_the_hardiness_zone","arguments":{"zipcode":"85001"}},{"name":"retrieve_the_hardiness_zone","arguments":{"zipcode":"80202"}},{"name":"retrieve_the_hardiness_zone","arguments":{"zipcode":"68101"}}]}
+{"id":"d_0226","calls":[{"name":"advanced_chart","arguments":{"symbol":"BINANCE:FBUSDT","studies":"MACD,EMA","format":"jpeg","theme":"light","interval":"1d"}}]}
+{"id":"d_0227","calls":[]}
+{"id":"d_0228","calls":[]}
+{"id":"d_0229","calls":[{"name":"get_screenshot_version_ecoindexes_id_screenshot_get","arguments":{"version":"v1","is_id":"12345"}},{"name":"get_screenshot_version_ecoindexes_id_screenshot_get","arguments":{"version":"v0","is_id":"67890"}}]}
+{"id":"d_0230","calls":[{"name":"gettotalsolved","arguments":{"username":"TechGuru"}},{"name":"get_all_posts","arguments":{"per_page":15,"page":2}}]}
+{"id":"d_0231","calls":[{"name":"getpetbyid","arguments":{"petid":789}},{"name":"get_product","arguments":{"is_id":1011}}]}
+{"id":"d_0232","calls":[]}
+{"id":"d_0233","calls":[{"name":"simulate_query_database","arguments":{"table":"users","conditions":[{"user_id":1},{"age":{"$gt":30}}]}}]}
+{"id":"d_0234","calls":[]}
+{"id":"d_0235","calls":[{"name":"get_by_climate","arguments":{"climate":"Tropical Rainforest"}}]}
+{"id":"d_0236","calls":[{"name":"races","arguments":{"season_id":2022}}]}
+{"id":"d_0237","calls":[{"name":"ayah_recitations","arguments":{"recitation_id":1,"ayah_key":"1:1"}}]}
+{"id":"d_0238","calls":[{"name":"cosine_similarity","arguments":{"vector_a":[0.8,0.2,0.1],"vector_b":[0.3,0.4,0.5]}},{"name":"is_power","arguments":{"num":64,"base":4}}]}
+{"id":"d_0239","calls":[]}
+{"id":"d_0240","calls":[]}
+{"id":"d_0241","calls":[{"name":"get_advisories_by_vendor","arguments":{"vendorid":"54321","limit":3}}]}
+{"id":"d_0242","calls":[{"name":"get_coin_issuance_blockchains","arguments":{"uuid":"bitcoin"}},{"name":"get_coin_issuance_blockchains","arguments":{"uuid":"ethereum"}},{"name":"crypto_exchanges","arguments":{"format":"json"}}]}
+{"id":"d_0243","calls":[{"name":"super_lig_standings","arguments":{"season":"2017"}},{"name":"super_lig_standings","arguments":{"season":"2018"}},{"name":"super_lig_standings","arguments":{"season":"2019"}}]}
+{"id":"d_0244","calls":[{"name":"get_channel_leaderboards","arguments":{"channel":"shadoune666"}},{"name":"get_channel_leaderboards","arguments":{"channel":"ludwig"}}]}
+{"id":"d_0245","calls":[]}
+{"id":"d_0246","calls":[{"name":"find_n_largest_numbers","arguments":{"nums":[11,22,33,44,55,66,77,88,99],"n":5}}]}
+{"id":"d_0247","calls":[{"name":"spac_price_targets","arguments":{"symbol":"SOFI"}},{"name":"spac_price_targets","arguments":{"symbol":"DKNG"}}]}
+{"id":"d_0248","calls":[]}
+{"id":"d_0249","calls":[{"name":"get_products_in_category","arguments":{"skip":0,"limit":10,"category":"Electronics"}}]}
+{"id":"d_0250","calls":[{"name":"email","arguments":{"email":"test1@test.com"}},{"name":"email","arguments":{"email":"test2@test.com"}},{"name":"email","arguments":{"email":"test3@test.com"}}]}
+{"id":"d_0251","calls":[]}
+{"id":"d_0252","calls":[{"name":"trainers_win_rate","arguments":{"last_days":45}},{"name":"trainers_win_rate","arguments":{"last_days":60}}]}
+{"id":"d_0253","calls":[{"name":"autocomplete_cities","arguments":{"city":"Del"}},{"name":"autocomplete_cities","arguments":{"city":"Cal"}}]}
+{"id":"d_0254","calls":[{"name":"links_finder","arguments":{"query":"climate change"}},{"name":"links_finder","arguments":{"query":"sustainability"}},{"name":"youtube_keyword_search","arguments":{"q":"renewable energy","gl":"de"}}]}
+{"id":"d_0255","calls":[]}
+{"id":"d_0256","calls":[{"name":"radical_stroke_number","arguments":{"rs":"5"}}]}
+{"id":"d_0257","calls":[{"name":"random_post","arguments":{"size":15}}]}
+{"id":"d_0258","calls":[{"name":"get_analysis","arguments":{"domain":"cnn.com"}},{"name":"get_analysis","arguments":{"domain":"bbc.com"}}]}
+{"id":"d_0259","calls":[{"name":"calculate_calorie_intake","arguments":{"weight_kg":80,"height_cm":180,"age":35,"sex":"female","activity_level":3,"goal":"gain"}},{"name":"calculate_calorie_intake","arguments":{"weight_kg":90,"height_cm":190,"age":40,"sex":"male","activity_level":1,"goal":"maintain"}}]}
+{"id":"d_0260","calls":[]}
+{"id":"d_0261","calls":[{"name":"binary_addition","arguments":{"a":"1011","b":"1101"}}]}
+{"id":"d_0262","calls":[{"name":"get_the_continents","arguments":{}},{"name":"get_the_continents","arguments":{"name":"Europe"}}]}
+{"id":"d_0263","calls":[{"name":"merge_sorted_lists","arguments":{"list1":[1,2,3],"list2":[4,5,6]}}]}
+{"id":"d_0264","calls":[{"name":"get_synthesize","arguments":{"text":"Hello, how are you?"}},{"name":"questionnaire_sentino","arguments":{}}]}
+{"id":"d_0265","calls":[{"name":"latest","arguments":{"lr":"fr-FR"}}]}
+{"id":"d_0266","calls":[{"name":"chi_square_independence_test","arguments":{"contingency_table":[[150,50],[100,100]],"significance_level":0.1}}]}
+{"id":"d_0267","calls":[{"name":"cagr","arguments":{"start_value":10000,"end_value":20000,"years":5}}]}
+{"id":"d_0268","calls":[]}
+{"id":"d_0269","calls":[{"name":"circle_area","arguments":{"radius":2.5}},{"name":"circle_area","arguments":{"radius":12.5}}]}
+{"id":"d_0270","calls":[{"name":"calculate_quarterly_dividend","arguments":{"total_dividend":1000000,"num_shares":200000}},{"name":"calculate_quarterly_dividend","arguments":{"total_dividend":1500000,"num_shares":300000}}]}
+{"id":"d_0271","calls":[{"name":"random_skin_from_weapon","arguments":{"weapon_name":"P90"}}]}
+{"id":"d_0272","calls":[{"name":"financial_balance_sheet","arguments":{"symbol":"QCOM","formstyle":"dataframe","freq":"A","freqtype":"5Y"}},{"name":"latest_information_for_symbol","arguments":{"symbol":"AVD"}}]}
+{"id":"d_0273","calls":[{"name":"get_scores_for_given_date","arguments":{"date":"2022-04-15"}}]}
+{"id":"d_0274","calls":[{"name":"get_cigar_average_length","arguments":{"wrapper":"Connecticut Shade","name":"Torpedo","filler":"Nicaragua","country":"Nicaragua","color":"Colorado Claro","strength":"Mild-Medium"}}]}
+{"id":"d_0275","calls":[{"name":"nitrous_endpoint","arguments":{}}]}
+{"id":"d_0276","calls":[]}
+{"id":"d_0277","calls":[{"name":"get_district_capital_by_name","arguments":{"name":"Ho Municipal"}},{"name":"get_district_capital_by_name","arguments":{"name":"Bolgatanga Municipal"}}]}
+{"id":"d_0278","calls":[{"name":"v1_whois","arguments":{"domain":"nytimes.com"}},{"name":"v1_whois","arguments":{"domain":"bbc.co.uk"}}]}
+{"id":"d_0279","calls":[{"name":"medias","arguments":{"user_id":"foodie_delight","batch_size":10,"next_cursor":"next_cursor_value"}},{"name":"user_lookup","arguments":{"screen_name":"TechNewsFlash"}}]}
+{"id":"d_0280","calls":[{"name":"get_channel_description","arguments":{"userid":"twitch_streamer_123"}}]}
+{"id":"d_0281","calls":[{"name":"dns","arguments":{"domain":"baidu.com"}},{"name":"get_products","arguments":{"limit":15,"skip":20}}]}
+{"id":"d_0282","calls":[{"name":"feeds_auto_complete","arguments":{"q":"carrot"}},{"name":"feeds_auto_complete","arguments":{"q":"lettuce"}}]}
+{"id":"d_0283","calls":[{"name":"v1_planets","arguments":{"max_period":500,"max_temperature":400,"min_mass":0.5}},{"name":"v1_planets","arguments":{"name":"Jupiter","max_radius":1.2}}]}
+{"id":"d_0284","calls":[{"name":"shares_float","arguments":{"symbol":"AAPL"}},{"name":"estimates","arguments":{"symbol":"AAPL"}}]}
+{"id":"d_0285","calls":[{"name":"vin_decoder","arguments":{"vin":"XYZ123456789012345"}}]}
+{"id":"d_0286","calls":[{"name":"get_products_in_category","arguments":{"limit":5,"skip":15,"category":"books"}}]}
+{"id":"d_0287","calls":[{"name":"analyze_social_group_dynamics","arguments":{"total":10,"extroverts":5,"introverts":5}}]}
+{"id":"d_0288","calls":[{"name":"is_rotation","arguments":{"str1":"hello","str2":"lohel"}}]}
+{"id":"d_0289","calls":[{"name":"free_access","arguments":{"get_dash_url":"https://example.com/dashboard"}},{"name":"latest_information_for_symbol","arguments":{"symbol":"ETH"}}]}
+{"id":"d_0290","calls":[]}
+{"id":"d_0291","calls":[]}
+{"id":"d_0292","calls":[]}
+{"id":"d_0293","calls":[{"name":"structural_analysis","arguments":{"building_id":"B456","floor_numbers":[2,4,6],"analysis_mode":"dynamic"}},{"name":"is_valid_ip_address","arguments":{"ip":"255.255.255.255"}}]}
+{"id":"d_0294","calls":[{"name":"product_data","arguments":{"product":"LG OLED55C1PUB"}},{"name":"product_data","arguments":{"product":"Dyson Cyclone V10"}}]}
+{"id":"d_0295","calls":[{"name":"check_1_param","arguments":{"vat":"DE123456789"}},{"name":"house_prices_get_points_of_interest","arguments":{"property_id":12345}}]}
+{"id":"d_0296","calls":[{"name":"light_travel_time","arguments":{"distance_in_light_years":5}},{"name":"mean_confidence_interval","arguments":{"std_dev":5,"sample_size":50,"mean":75,"confidence":0.99}}]}
+{"id":"d_0297","calls":[]}
+{"id":"d_0298","calls":[]}
+{"id":"d_0299","calls":[{"name":"constructors_standings","arguments":{"year":1999}}]}
+{"id":"d_0300","calls":[{"name":"create_histogram","arguments":{"data":[10,20,20,30,30,30,40,40,40,40]}}]}

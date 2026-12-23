@@ -1,0 +1,2 @@
+{"id":"d_0165","calls":[{"name":"mean_confidence_interval","arguments":{"std_dev":0.5,"sample_size":1000,"mean":50}}]}
+{"id":"d_0196","calls":[{"name":"local_weather_api","arguments":{"q":"Sydney","num_of_days":7,"aqi":"no","lang":"en"}}]}

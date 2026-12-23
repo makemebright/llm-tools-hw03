@@ -1,0 +1,29 @@
+{
+  "signature": "dadbffd65b4f1f50ebc2517187b4a2298fe025d5d932e4535f611c2968e4e2e5",
+  "arm": "hard",
+  "start_sha": "5f2caa22f95a1361c003898999953dd1374d0889a2735c8bf189b62ed6f079f5",
+  "seed": 72613,
+  "lr": 5e-05,
+  "train_minutes": 15.512734317333344,
+  "peak_memory_gb": 4.82448128,
+  "trainable_params": 10822656,
+  "batch": 16,
+  "steps": 160,
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.27.0",
+    "accelerate": "1.16.0",
+    "peft": "0.22.0",
+    "bitsandbytes": "0.50.2",
+    "fla-core": "0.6.1",
+    "triton": "3.6.0"
+  },
+  "input_tokens": 771322,
+  "output_tokens": 82536,
+  "checksums": {
+    "adapter_model.safetensors": "75216536805c08fc5afe76e48cd0ad4dcf0ea09c2f2ec70d976f17a9066b815d",
+    "adapter_config.json": "56dd42478cb6095e78162198b01a0d90f4709988dab846777ea0a30836857172",
+    "history.json": "91b4572d3cb647bb8fd0bcc172ead0eda392e6a7fd046405e23308e078ce4e97"
+  },
+  "gpu": "Tesla T4"
+}

@@ -1,0 +1,2 @@
+{"id":"d_0106","calls":[{"name":"getfutureeventsbytopic","arguments":{"topic":"Artificial Intelligence","page":3}},{"name":"get_vehicule_info","arguments":{"host_name":"https://mycustomhost.com","immatriculation":"CC-789-DE"}}]}
+{"id":"d_0196","calls":[{"name":"local_weather_api","arguments":{"q":"Sydney","num_of_days":7,"aqi":"no","lang":"en"}}]}
