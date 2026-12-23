@@ -1,0 +1,30 @@
+{"id":"d_0006_orig","calls":[{"name":"find_first_non_repeating_char","arguments":{"s":"aabcc"}}]}
+{"id":"d_0006_edit","calls":[{"name":"action_701","arguments":{"s":"aabcc"}}]}
+{"id":"d_0011_orig","calls":[{"name":"word_frequency","arguments":{"text":"Machine learning is a subset of artificial intelligence that provides systems the ability to automatically learn and improve from experience without being explicitly programmed. It focuses on the development of computer programs that can access data and use it to learn for themselves."}}]}
+{"id":"d_0011_edit","calls":[{"name":"action_702","arguments":{"text":"Machine learning is a subset of artificial intelligence that provides systems the ability to automatically learn and improve from experience without being explicitly programmed. It focuses on the development of computer programs that can access data and use it to learn for themselves."}}]}
+{"id":"d_0015_orig","calls":[{"name":"find_majority_element","arguments":{"nums":[2,2,1,1,1,2,2]}}]}
+{"id":"d_0015_edit","calls":[{"name":"action_703","arguments":{"nums":[2,2,1,1,1,2,2]}}]}
+{"id":"d_0032_orig","calls":[{"name":"whois","arguments":{"domain":"google.com"}},{"name":"whois","arguments":{"domain":"facebook.com"}}]}
+{"id":"d_0032_edit","calls":[{"name":"action_704","arguments":{"domain":"google.com"}},{"name":"action_704","arguments":{"domain":"facebook.com"}}]}
+{"id":"d_0047_orig","calls":[{"name":"find_n_largest_numbers","arguments":{"nums":[12,45,67,23,89,34,56],"n":2}}]}
+{"id":"d_0047_edit","calls":[{"name":"action_705","arguments":{"nums":[12,45,67,23,89,34,56],"n":2}}]}
+{"id":"d_0074_orig","calls":[{"name":"assess_diabetes_risk","arguments":{"weight_lbs":150,"height_inches":65,"activity":"moderately active"}}]}
+{"id":"d_0074_edit","calls":[{"name":"action_706","arguments":{"weight_lbs":150,"height_inches":65,"activity":"moderately active"}}]}
+{"id":"d_0078_orig","calls":[{"name":"nsfw_image_classification","arguments":{"link":"https://example.com/image9.jpg"}},{"name":"nsfw_image_classification","arguments":{"link":"https://example.com/image10.jpg"}}]}
+{"id":"d_0078_edit","calls":[{"name":"action_707","arguments":{"link":"https://example.com/image9.jpg"}},{"name":"action_707","arguments":{"link":"https://example.com/image10.jpg"}}]}
+{"id":"d_0079_orig","calls":[{"name":"forecast_weather_api","arguments":{"q":"Sydney","days":3}},{"name":"alerts_active_region_region","arguments":{"region":"SYD"}}]}
+{"id":"d_0079_edit","calls":[{"name":"action_708","arguments":{"q":"Sydney","days":3}},{"name":"alerts_active_region_region","arguments":{"region":"SYD"}}]}
+{"id":"d_0082_orig","calls":[{"name":"fetch_details_of_multiple_records","arguments":{"is_id":"98765,45678"}}]}
+{"id":"d_0082_edit","calls":[{"name":"action_709","arguments":{"is_id":"98765,45678"}}]}
+{"id":"d_0174_orig","calls":[{"name":"create_histogram","arguments":{"data":[1,2,3,5,8,13,21,34,55,89,144,233,377,610,987],"bins":20}}]}
+{"id":"d_0174_edit","calls":[{"name":"action_710","arguments":{"data":[1,2,3,5,8,13,21,34,55,89,144,233,377,610,987],"bins":20}}]}
+{"id":"d_0234_orig","calls":[{"name":"is_perfect_square","arguments":{"num":625}}]}
+{"id":"d_0234_edit","calls":[{"name":"action_711","arguments":{"num":625}}]}
+{"id":"d_0245_orig","calls":[{"name":"list_of_hotel_types","arguments":{}}]}
+{"id":"d_0245_edit","calls":[{"name":"action_712","arguments":{}}]}
+{"id":"d_0255_orig","calls":[{"name":"forecast_weather_api","arguments":{"q":"New York City","days":3}},{"name":"get_forecastdata_by_lat_lon","arguments":{"lat":40.7128,"lon":-74.006,"lang":"en"}}]}
+{"id":"d_0255_edit","calls":[{"name":"action_713","arguments":{"q":"New York City","days":3,"lang":"en"}},{"name":"get_forecastdata_by_lat_lon","arguments":{"lat":40.7128,"lon":-74.006,"lang":"en"}}]}
+{"id":"d_0260_orig","calls":[{"name":"list_of_countries","arguments":{}}]}
+{"id":"d_0260_edit","calls":[{"name":"action_714","arguments":{}}]}
+{"id":"d_0290_orig","calls":[{"name":"brands_detail","arguments":{"is_id":12345}}]}
+{"id":"d_0290_edit","calls":[{"name":"action_715","arguments":{"is_id":12345}}]}

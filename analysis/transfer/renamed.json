@@ -1,0 +1,147 @@
+{
+  "weights": "5f2caa22f95a1361c003898999953dd1374d0889a2735c8bf189b62ed6f079f5",
+  "predict": "7ef87ee7e404bd920fb9e75b330ca1909d950ee9a40a013d693f1e9753fca978",
+  "inputs": "08014858df8c426fa1d27b77d98a8fbd247b4d04e1db8c9be5e9db03201a27a8",
+  "outputs": "b44f20147d1c5f690574b0ce0e944be2e97a7ee4f298ae71dab8e25cab3246dc",
+  "torch": "2.14.1+cpu",
+  "device": "cpu",
+  "dtype": "torch.bfloat16",
+  "seconds": 345.7750067800007,
+  "cases": [
+    {
+      "id": "d_0006",
+      "demo": "tr_0347",
+      "used_in_demo_answer": true,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0011",
+      "demo": "tr_0285",
+      "used_in_demo_answer": false,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0015",
+      "demo": "tr_4121",
+      "used_in_demo_answer": true,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0032",
+      "demo": "tr_2902",
+      "used_in_demo_answer": true,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0047",
+      "demo": "tr_2669",
+      "used_in_demo_answer": true,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0074",
+      "demo": "tr_1991",
+      "used_in_demo_answer": true,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0078",
+      "demo": "tr_3125",
+      "used_in_demo_answer": false,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0079",
+      "demo": "tr_4668",
+      "used_in_demo_answer": true,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0082",
+      "demo": "tr_4460",
+      "used_in_demo_answer": false,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0174",
+      "demo": "tr_0655",
+      "used_in_demo_answer": true,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0234",
+      "demo": "tr_1036",
+      "used_in_demo_answer": true,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0245",
+      "demo": "tr_0210",
+      "used_in_demo_answer": false,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0255",
+      "demo": "tr_4668",
+      "used_in_demo_answer": true,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0260",
+      "demo": "tr_3641",
+      "used_in_demo_answer": false,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    },
+    {
+      "id": "d_0290",
+      "demo": "tr_2577",
+      "used_in_demo_answer": true,
+      "cpu_matches_gpu": true,
+      "cpu_called_old": true,
+      "tracks": true,
+      "after": "new"
+    }
+  ]
+}

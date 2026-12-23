@@ -1,0 +1,6 @@
+{
+  "commit": "de179be8bab5f6c54f7b300672e10cadaeb5f326",
+  "gpu": "Tesla T4",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "weights": "ffb4e50e72f866d29e6a4100f88342570a42df275877ac254d4837774d53be48"
+}

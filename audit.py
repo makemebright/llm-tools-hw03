@@ -95,24 +95,39 @@ def check_tables(data, train, dev):
         paired(results["zero"]["audit"], selected["audit"]) == data["control"],
         "Контроль",
     )
-    print(f"Проверено {len(table)} строк CSV и {len(PAIRS)} парных сравнений.")
+    print(f"Первый этап · {len(table)} строк CSV и {len(PAIRS)} парных сравнений.")
     compare_control(results)
     hard = sum(
         not any(flags)
         for flags in zip(*(r["dev"]["correct"] for r in results.values()), strict=True)
     )
-    print("Запросов без точного ответа во всех вариантах", hard)
+    print("Запросов без точного ответа во всех вариантах первого этапа", hard)
     final = predictions[data["checkpoint"]]
     reverse = read_rows("dev_predictions/reversed.jsonl")
     probe, _ = order_probe(dev, final, reverse)
     require(probe == data["order_probe"], "Перестановка функций")
     print("Обратный порядок инструментов", probe)
     # The original workflow can still export a standalone first-stage archive.
-    if followup or Path("analysis/continuation").is_dir():
+    stage2 = [r for r in followup if r["name"].startswith("s2_")]
+    stage3 = [r for r in followup if r["name"].startswith("s3_")]
+    require(followup == stage2 + stage3, "Состав продолжения experiments.csv")
+    if stage2 or Path("analysis/continuation").is_dir():
         from analysis.continuation.verify import verify_run
 
-        print("Продолжение обучения · dev / подбор / контроль")
-        verify_run(train, dev, followup, results["full"]["train"], exact_mcnemar, holm)
+        print("Продолжение обучения · подбор / контроль / dev")
+        verify_run(train, dev, stage2, results["full"]["train"], exact_mcnemar, holm)
+    if stage3 or Path("analysis/transfer").is_dir():
+        from analysis.transfer import verify as transfer
+
+        print("Примеры в промпте · подбор / контроль / dev")
+        transfer.verify_run(train, dev, stage3, results["full"]["train"], exact_mcnemar, holm)
+        transfer.check_probes(
+            train,
+            dev,
+            load(transfer.ROOT / "assignment.json"),
+            read_rows(transfer.ROOT / "matched.jsonl"),
+        )
+    print("Всего проверено строк experiments.csv", len(table) + len(followup))
     return final, reverse
 
 

@@ -9,6 +9,8 @@ from pathlib import Path
 
 from analysis.continuation import verify as stage
 from analysis.continuation.refine import changes_switch, implied_default, select
+from analysis.transfer import probe as rename_probe
+from analysis.transfer import verify as transfer
 from audit import exact_mcnemar, holm
 from common import load, read_rows, user_text
 from probe_cases import (
@@ -20,6 +22,7 @@ from probe_cases import (
     scalar_conflicts,
     verify_cases,
 )
+from score import norm_calls
 
 
 class ProbeTests(unittest.TestCase):
@@ -95,7 +98,7 @@ class ContinuationTests(unittest.TestCase):
         cls.dev = read_rows("data/dev.jsonl")
         cls.train = read_rows("data/train.jsonl")
         with open("experiments.csv", encoding="utf-8") as f:
-            cls.table = list(csv.DictReader(f))[11:]
+            cls.table = [r for r in csv.DictReader(f) if r["name"].startswith("s2_")]
         cls.weights = load("diagnostics.json")["results"]["full"]["train"]
 
     def replay(self, table):
@@ -148,6 +151,131 @@ class ContinuationTests(unittest.TestCase):
         self.assertLessEqual(len(text.split()), 1500)
         self.assertIn("ChatGPT", text)
         self.assertTrue(all(case in text for case in CASES))
+
+
+class TransferTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.dev = read_rows("data/dev.jsonl")
+        cls.train = read_rows("data/train.jsonl")
+        cls.plans = load(transfer.ROOT / "assignment.json")
+        cls.pred = {
+            m: read_rows(transfer.ROOT / (m + ".jsonl")) for m in transfer.MODES
+        }
+
+    def test_official_scores_and_repeat(self):
+        with open("experiments.csv", encoding="utf-8") as f:
+            table = [r for r in csv.DictReader(f) if r["name"].startswith("s3_")]
+        weights = load("diagnostics.json")["results"]["full"]["train"]
+        with redirect_stdout(io.StringIO()):
+            groups = transfer.verify_run(
+                self.train, self.dev, table, weights, exact_mcnemar, holm
+            )
+        hits = [sum(groups["dev"][m]["correct"]) for m in transfer.MODES]
+        self.assertEqual(hits, [246, 243, 222, 247])
+        self.assertEqual(groups["dev"]["matched"]["by_calls"]["0"], [44, 60])
+        self.assertEqual(load(transfer.ROOT / "decision.json")["selected"], "direct")
+
+    def test_rerun_excludes_unparsed_and_rejects_missing(self):
+        rows = read_rows("data/test_inputs.jsonl")
+        pred = read_rows("test_answers.jsonl")
+        repeat = read_rows(transfer.ROOT / "v1_rerun.jsonl")
+        self.assertEqual(transfer.agreement(pred, pred, rows)["agreed"], 497)
+        same = transfer.agreement(pred, repeat[::-1], rows)
+        self.assertEqual(same["agreed"], 496)
+        self.assertEqual(same["different"], ["t_0232"])
+        with self.assertRaises(ValueError):
+            transfer.agreement(pred, repeat[:-1], rows)
+
+    def test_control_cannot_contain_the_same_example(self):
+        blind = transfer.blind(self.dev)
+        self.assertTrue(all(set(r) == {"id", "tools", "query"} for r in blind))
+        data = deepcopy(self.plans)
+        chosen = next(v for v in data.values() if v)
+        chosen["control"] = chosen["matched"]
+        with self.assertRaisesRegex(ValueError, "Пересечение имён"):
+            transfer.check_assignments(self.train, blind, data)
+
+    def test_consensus_and_fallback_are_enforced(self):
+        covered = {i for i, v in self.plans.items() if v}
+        self.assertEqual(len(covered), 280)
+        self.assertEqual(
+            transfer.check_consensus(self.pred, covered), ["d_0049", "d_0134"]
+        )
+        preds = deepcopy(self.pred)
+        record = next(p for p in preds["matched"] if p["id"] not in covered)
+        record["calls"] = [] if record["calls"] else None
+        with self.assertRaisesRegex(ValueError, "отсутствии пары"):
+            transfer.check_consensus(preds, covered)
+
+    def test_counterfactual_changes_only_the_demo(self):
+        inp = transfer.blind(self.dev)
+        cases = rename_probe.build(self.train, inp, self.plans, self.pred["matched"])
+        self.assertEqual(len(cases), 15)
+        self.assertEqual(
+            sum(
+                old in rename_probe.names(demo["answers"])
+                for _, demo, _, old, _ in cases
+            ),
+            10,
+        )
+        before = {r["id"]: r for r in inp}
+        for r, demo, edit, old, new in cases:
+            self.assertEqual(before[r["id"]], r)
+            self.assertTrue({old, new}.isdisjoint(rename_probe.names(r["tools"])))
+            restored = deepcopy(edit)
+            for item in restored["tools"] + restored["answers"]:
+                if item["name"] == new:
+                    item["name"] = old
+            self.assertEqual(restored, demo)
+
+    def test_renamed_functions_follow_the_demo(self):
+        with redirect_stdout(io.StringIO()):
+            results = transfer.check_probes(
+                self.train, self.dev, self.plans, self.pred["matched"]
+            )
+        self.assertEqual(len(results), 15)
+        self.assertTrue(all(r["cpu_matches_gpu"] and r["tracks"] for r in results))
+        cases = rename_probe.build(
+            self.train, self.dev, self.plans, self.pred["matched"]
+        )
+        responses = {
+            p["id"]: p["calls"] for p in read_rows(transfer.ROOT / "renamed.jsonl")
+        }
+        other_changes = []
+        for r, _, _, old, new in cases:
+            i = r["id"]
+            original = responses[i + "_orig"]
+            renamed = [
+                {**c, "name": new if c["name"] == old else c["name"]} for c in original
+            ]
+            if norm_calls(renamed) != norm_calls(responses[i + "_edit"]):
+                other_changes.append(i)
+        self.assertEqual(other_changes, ["d_0255"])
+
+    def test_unavailable_calls_in_each_mode(self):
+        inventory = {r["id"]: rename_probe.names(r["tools"]) for r in self.dev}
+        require_refusal = {r["id"] for r in self.dev if not r["answers"]}
+        for mode, answers in self.pred.items():
+            outside = {
+                p["id"]
+                for p in answers
+                if rename_probe.names(p["calls"]) - inventory[p["id"]]
+            }
+            self.assertEqual(len(outside), 15 if mode == "matched" else 0)
+            self.assertTrue(outside <= require_refusal)
+
+    def test_transfer_notebook_has_reviewed_selector_and_no_outputs(self):
+        nb = load(transfer.ROOT / "transfer_t4.ipynb")
+        selector = (transfer.ROOT / "retrieve.py").read_text(encoding="utf-8")
+        code = []
+        for cell in nb["cells"]:
+            if cell["cell_type"] == "code":
+                self.assertFalse(cell["outputs"])
+                body = "".join(cell["source"])
+                compile(body, "transfer_t4", "exec")
+                code.append(body)
+        self.assertTrue(any(selector in body for body in code))
 
 
 if __name__ == "__main__":
